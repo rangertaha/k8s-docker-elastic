@@ -1,16 +1,15 @@
 # k8s-docker-elastic
 
+Archived. This was built for Elasticsearch on Kubernetes in 2017 and isn't maintained. Use the official `docker.elastic.co/elasticsearch/elasticsearch` image, or [ECK](https://www.elastic.co/guide/en/cloud-on-k8s/current/index.html) on Kubernetes.
 
 Elasticsearch Docker image for kubernetes.
 
 [![Docker Repository on Quay.io](https://quay.io/repository/rangertaha/k8s-docker-elastic/status "Docker Repository on Quay.io")](https://quay.io/repository/rangertaha/k8s-docker-elastic)
 
-
 ## Installs
 
 * [OpenJDK 8u112](http://openjdk.java.net/projects/jdk8u/releases/8u112.html)
 * [Elasticsearch 5.3.0](https://www.elastic.co/guide/en/elasticsearch/reference/5.3/release-notes-5.3.0.html)
-
 
 ## Run
 
@@ -104,3 +103,10 @@ This image can be configured by means of environment variables, that one can set
 * [X_PACK_GRAPH_ENABLED](https://www.elastic.co/guide/en/x-pack/current/installing-xpack.html)
 * [X_PACK_WATCHER_ENABLED](https://www.elastic.co/guide/en/x-pack/current/installing-xpack.html)
 
+## Credits
+
+Based on [pires/docker-elasticsearch](https://github.com/pires/docker-elasticsearch). See [NOTICE](NOTICE).
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).

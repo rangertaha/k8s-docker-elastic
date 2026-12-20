@@ -1,0 +1,6 @@
+k8s-docker-elastic
+Copyright 2017 Rangertaha
+
+This is based on docker-elasticsearch by Paulo Pires
+(https://github.com/pires/docker-elasticsearch), licensed under the
+Apache License, Version 2.0. The Dockerfile, run.sh and README come from it.
